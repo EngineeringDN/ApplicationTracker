@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+.venv/
+
+# Local DB / SQLite
+*.db
+*.sqlite3
+instance/
+
+# Environment / secrets
+.env
+.env.*

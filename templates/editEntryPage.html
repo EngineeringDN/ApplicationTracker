@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Entry</title>
+  </head>
+  <body>
+    <h3>Edit Entry</h3>
+    <form action="/edit/{{job.id}}" method="post">
+      <label for="Company">Company:</label>
+      <input type="text" name="company" id="Company" value="{{job.company}}" />
+      <label for="role">Role:</label>
+      <input type="text" name="role" id="role" value="{{job.role}}" />
+      <label for="sendDate">Dispatch Date:</label>
+      <input
+        type="date"
+        name="dispatchDate"
+        id="dispatchDate"
+        value="{{job.dispatchDate}}"
+      />
+      <label for="status">Status:</label>
+      <select name="status" id="status">
+        <option value="applied">Applied</option>
+        <option value="accepted">Accepted</option>
+        <option value="denied">Denied</option>
+        <option value="appointment">Appointement</option>
+      </select>
+      <button type="submit">Done</button>
+      <button><a href="/">Cancel</a></button>
+    </form>
+  </body>
+</html>
