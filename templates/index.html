@@ -16,6 +16,8 @@
         <input type="text" name="company" id="company" />
         <label for="role">Role:</label>
         <input type="text" name="role" id="role" />
+        <label for="location">Location:</label>
+        <input type="text" name="location" id="location" />
         <label for="sendDate">Dispatch Date:</label>
         <input type="date" name="dispatchDate" id="dispatchDate" />
         <label for="status">Status:</label>
@@ -33,7 +35,7 @@
       <li class="job-card">
         <p>ID: {{ job.id }}</p>
         <p>Role: {{job.role}}</p>
-        <p>Company: {{job.company}}</p>
+        <p>Company: {{job.company.name}}</p>
         <p>Applied on: {{(job.dispatchDate).strftime('%Y-%m-%d')}}</p>
         <p>Status: {{(job.status).capitalize()}}</p>
         <form action="/delete/{{job.id}}" method="post">
