@@ -22,7 +22,7 @@ class Company(db.Model):
     name: Mapped[str] = mapped_column(String(100), nullable=False)
     name_ident: Mapped[str] = mapped_column(String(100), nullable=False, unique=True)
     location: Mapped[str] = mapped_column(String(50), nullable=False)
-    jobs: Mapped[list["Job"]] = relationship(back_populates="company")
+    jobs: Mapped["Job"] = relationship(back_populates="company")
 
 
     @classmethod
